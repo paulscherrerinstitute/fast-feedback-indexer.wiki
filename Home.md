@@ -1,6 +1,13 @@
 # Issues
 A list of issues you may encounter and ideas for a remedy.
 
+## Code Version
+Sometimes it is useful to get the exact version of the code that was compiled and linked into the library. This is possible by setting the environment variable INDEXER_LOG_LEVEL=info and run some code that initializes the library, e.g. running a simple indexing operation. If the code was compiled from a repository clone, you'll see the commit hash
+
+```
+(version) 608f7229f12490105675fcff71bd04bb9dff54a0: Fri, 22 Nov 2024 10:29:53 +0100
+```
+
 ## Exceptions
 - *cudaErrorInsufficientDriver*: Most likely caused by an Nvidia GPU driver that is too old for the CUDA version used by the indexer, see https://docs.nvidia.com/deploy/cuda-compatibility
 - *cudaErrorLaunchOutOfResources*: Most likely caused by the fact, that there isn't enough GPU memory, for various possible reasons
