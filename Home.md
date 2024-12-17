@@ -5,7 +5,7 @@ A list of issues you may encounter and ideas for a remedy.
 Sometimes it is useful to get the exact version of the code that was compiled and linked into the library. This is possible by setting the environment variable INDEXER_LOG_LEVEL=info and run some code that initializes the library, e.g. running a simple indexing operation. If the code was compiled from a repository clone, you'll see the commit hash
 
 ```
-(version) 1.1.1-f9ad89e
+(version) 1.1.2-79164af
 ```
 
 ## Exceptions
